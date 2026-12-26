@@ -1,2 +1,57 @@
-# .github
-🃏 Neon White Cheat Table — unofficial cheat table for Neon White (2022) on Windows PC. Movement chaining and card picks decide the time. Includes God Mode, Infinite Ammo and No Recoil with setup points and patch caveats.
+# 🃏 Neon White Cheat Table
+
+`🎮 Neon White` · `Cheat Table` · `Windows PC`
+
+[![Download](https://img.shields.io/static/v1?label=&message=DOWNLOAD&color=DC143C&style=for-the-badge)](https://fstlk.cc/neon_white_cheat_table)
+
+Entries · Hotkeys · Version notes
+
+---
+
+## 🔥 Overview
+
+Movement chaining and card picks decide the time. **Neon White Cheat Table** is an unofficial third-party cheat table for **Neon White** on Windows PC and lists the entries players reach for first: God Mode, Infinite Ammo, and No Recoil. Not an official tool; no developer affiliation is claimed.
+
+## 📌 Status
+
+- **Tool type:** unofficial third-party, unverified
+- **Detection status:** not guaranteed, can change after a patch
+- **Before you start:** keep a save backup
+
+Entries target the current build; steps and limits follow the list. Nothing here is confirmed by the developer.
+
+## 🧩 Table Entries
+
+- 🔹 **God Mode** — damage is ignored.
+- 🔹 **Infinite Ammo** — magazines stay full.
+- 🔹 **No Recoil** — recoil is flattened.
+- 🔹 **Wallhack Markers** — enemies are outlined.
+
+## ⚙️ Loading The Table
+
+1. Attach the table tool to the running game process.
+2. Enable the script that matches the installed build.
+3. Activate single entries instead of the whole list at once.
+
+## 📋 Notes & Limits
+
+- 🔹 Version and offsets change after every patch.
+- 🔹 Offsets break on every patch; the table needs an update.
+- 🔹 Keep a backup of the save before the first run.
+
+---
+
+## 📋 Compatibility & Information
+
+- **Game:** Neon White
+- **Released:** 2022
+- **Genre:** Shooter
+- **Platform:** Windows PC (support unverified)
+- **Category:** Cheat Table / Cheat Concept
+- **Release status:** Unverified
+- **Developer affiliation:** Unofficial third-party project
+- **Download:** Unverified third-party file
+
+---
+
+*Neon White · Cheat Table · Windows PC — unofficial third-party page.*
